@@ -1,0 +1,9 @@
+# schemas/classify.json
+{
+  "type": "object",
+  "required": ["category"],
+  "properties": {
+    "category": {"enum": ["доступ", "оплата", "баг", "как_сделать", "другое"]}
+  },
+  "additionalProperties": false
+}

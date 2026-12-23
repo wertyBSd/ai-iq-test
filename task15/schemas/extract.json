@@ -1,0 +1,12 @@
+# schemas/extract.json
+{
+  "type": "object",
+  "required": ["client", "contact", "deadline", "budget"],
+  "properties": {
+    "client":   {"type": "string"},
+    "contact":  {"type": ["string", "null"]},
+    "deadline": {"type": ["string", "null"]},
+    "budget":   {"type": ["number", "null"]}
+  },
+  "additionalProperties": false
+}

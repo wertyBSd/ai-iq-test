@@ -1,0 +1,12 @@
+# schemas/log.json
+{
+  "type": "object",
+  "required": ["ts", "level", "service", "message"],
+  "properties": {
+    "ts":      {"type": "string", "format": "date-time"},
+    "level":   {"enum": ["INFO", "WARN", "ERROR", "DEBUG"]},
+    "service": {"type": "string"},
+    "message": {"type": "string"}
+  },
+  "additionalProperties": false
+}
